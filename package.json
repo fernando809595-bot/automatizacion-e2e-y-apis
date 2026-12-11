@@ -1,0 +1,9 @@
+{
+    "name": "proyecto-automatizacion",
+    "devDependencies": {
+        "cypress": "^13.13.0"
+    },
+    "allowScripts": {
+        "cypress@13.17.0": true
+    }
+}

@@ -1,0 +1,4 @@
+node_modules/
+slnx.sqlite
+cypress/screenshots/
+cypress/videos/

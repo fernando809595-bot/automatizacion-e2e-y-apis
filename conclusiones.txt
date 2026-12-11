@@ -1,0 +1,16 @@
+CONCLUSIONES
+
+E2E - SauceDemo:
+Se valido el flujo completo de compra con standard_user.
+Se agregaron 2 productos, se visualizo el carrito, se completo el
+formulario y se finalizo con "Thank you for your order!".
+Resultado: Flujo funciona sin defectos bloqueantes.
+
+APIS - Demoblaze:
+Se valido el registro y login por API.
+Crear usuario nuevo funciona, crear duplicado da error correcto,
+login correcto devuelve token y login con clave mala da error
+"Wrong password".
+Resultado: API de autenticacion funciona correctamente.
+
+Conclusion general: Ambos flujos automatizados pasaron al 100%.
