@@ -1,5 +1,5 @@
 describe('APIS - Demoblaze Signup y Login', () => {
-    const username = 'gladys_' + Date.now();
+    const username = 'Darwin_' + Date.now();
     const password = '123456';
   
     it('1. Crear usuario nuevo', () => {

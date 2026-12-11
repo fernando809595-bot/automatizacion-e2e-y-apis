@@ -17,7 +17,7 @@ describe('E2E - Flujo de compra SauceDemo', () => {
   
       // 4. Completar el formulario de compra
       cy.get('[data-test="checkout"]').click();
-      cy.get('[data-test="firstName"]').type('Gladys');
+      cy.get('[data-test="firstName"]').type('Darwin');
       cy.get('[data-test="lastName"]').type('Viveros');
       cy.get('[data-test="postalCode"]').type('170101');
       cy.get('[data-test="continue"]').click();
